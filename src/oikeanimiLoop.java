@@ -24,7 +24,7 @@ public class oikeanimiLoop {
             if (userInput.equalsIgnoreCase(oikeanimi)) {
                 System.out.println("Congratulations!");
                 System.out.println("You guessed " + yritykset + " times.");
-                System.out.println("You are awesome!");
+              
                 break;
             } else {
                 System.out.println("Try again!");
