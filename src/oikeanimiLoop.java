@@ -4,6 +4,7 @@ public class oikeanimiLoop {
     public static void main(String[] args) {
        //lisätkää kommentilla nimenne tänne
        // Valtteri Santanen
+       // Yen Hoang
         Scanner scanner = new Scanner(System.in);
         String oikeanimi = "Emma";
         int yritykset = 0;
