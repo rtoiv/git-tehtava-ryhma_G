@@ -6,7 +6,7 @@ public class oikeanimiLoop {
        // Valtteri Santanen
        // Yen Hoang
         Scanner scanner = new Scanner(System.in);
-        String oikeanimi = "Emma";
+        String oikeanimi = "Hanna";
         int yritykset = 0;
 
         while (true) {
